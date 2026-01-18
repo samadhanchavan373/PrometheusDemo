@@ -1,0 +1,6 @@
+@PrometheusDemo_HostAddress = http://localhost:5009
+
+GET {{PrometheusDemo_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
